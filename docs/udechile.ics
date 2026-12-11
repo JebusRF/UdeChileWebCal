@@ -422,6 +422,16 @@ DESCRIPTION:Club: Universidad de Chile\n\nTorneo: Copa Chile\n\nEstadio: E
 LOCATION:Estadio El Teniente
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Colo Colo vs Universidad de Chile
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+UID:401940759@jebusrf
+DESCRIPTION:Club: Universidad de Chile\n\nTorneo: Copa Chile\n\nEstadio: E
+ stadio El Teniente\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/U
+ deChileWebCal/
+LOCATION:Estadio El Teniente
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Universidad de Chile vs Palestino
 DTSTART:20260305T003000Z
 DTEND:20260305T023000Z
